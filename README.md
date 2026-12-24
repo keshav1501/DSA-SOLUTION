@@ -41,4 +41,12 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2262-total-appeal-of-a-string) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/keshav1501/DSA-SOLUTION/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/keshav1501/DSA-SOLUTION/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
