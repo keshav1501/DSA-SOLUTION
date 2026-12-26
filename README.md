@@ -20,6 +20,7 @@ Platforms: LeetCode & GeeksforGeeks
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -62,4 +64,12 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/keshav1501/DSA-SOLUTION/tree/master/0672-bulb-switcher-ii) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
