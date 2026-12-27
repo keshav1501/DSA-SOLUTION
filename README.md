@@ -26,6 +26,7 @@ Platforms: LeetCode & GeeksforGeeks
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -48,6 +49,7 @@ Platforms: LeetCode & GeeksforGeeks
 | ------- |
 | [0319-bulb-switcher](https://github.com/keshav1501/DSA-SOLUTION/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/keshav1501/DSA-SOLUTION/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -72,4 +74,5 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
