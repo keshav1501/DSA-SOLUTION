@@ -44,6 +44,7 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Math
 |  |
 | ------- |
@@ -58,6 +59,7 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/keshav1501/DSA-SOLUTION/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -69,6 +71,7 @@ Platforms: LeetCode & GeeksforGeeks
 ## Array
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
@@ -80,4 +83,16 @@ Platforms: LeetCode & GeeksforGeeks
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
