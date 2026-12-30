@@ -18,12 +18,14 @@ Platforms: LeetCode & GeeksforGeeks
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3894-traffic-signal-color) |
@@ -39,6 +41,7 @@ Platforms: LeetCode & GeeksforGeeks
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
@@ -71,6 +74,7 @@ Platforms: LeetCode & GeeksforGeeks
 ## Array
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/keshav1501/DSA-SOLUTION/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3964-minimum-lights-to-illuminate-a-road) |
