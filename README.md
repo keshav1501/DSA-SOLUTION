@@ -90,6 +90,7 @@ Platforms: LeetCode & GeeksforGeeks
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/keshav1501/DSA-SOLUTION/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/keshav1501/DSA-SOLUTION/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
